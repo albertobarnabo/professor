@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/professor-hero.png" alt="Professor hero image" width="280" />
+</p>
+
 # professor
 
 **A Claude skill that designs explanations before anything gets produced.**
