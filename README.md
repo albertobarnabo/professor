@@ -58,7 +58,7 @@ Then:
 
 > Read SKILL.md and produce an Explanation Script for **how hash tables achieve O(1) lookup**.
 
-The skill is medium-independent. Hand the finished script to a person, to a slide deck, or to an animation skill such as [manim-craft](https://github.com/albi/manim-craft) — a separate project, deliberately decoupled: either skill works without the other.
+The skill is medium-independent. Hand the finished script to a person, to a slide deck, or to an animation skill such as [manim-craft](https://github.com/albertobarnabo/manim-craft) — a separate project, deliberately decoupled: either skill works without the other.
 
 ## Does it work?
 
